@@ -1,0 +1,693 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b35">
+<title>AMAN DIGITAL INDIA | Useful Links Portal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f4f6fb;color:#172033;line-height:1.6}
+header{background:linear-gradient(135deg,#101b35,#174b83);color:white;padding:24px 16px}
+.nav{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:800;letter-spacing:.5px}
+.logo span{color:#ffd43b}
+.nav small{color:#dce8ff}
+.hero{max-width:900px;margin:35px auto 10px;text-align:center;padding:0 12px}
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{color:#e2eaff}
+.search-area{max-width:720px;margin:24px auto 0;display:flex;gap:8px}
+.search-area input{flex:1;min-width:0;padding:15px;border:0;border-radius:10px;font-size:16px;outline:none}
+.search-area button{padding:12px 20px;border:0;border-radius:10px;background:#ffd43b;color:#172033;font-weight:bold;cursor:pointer}
+main{max-width:1150px;margin:28px auto;padding:0 15px}
+.section-title{font-size:23px;margin:28px 0 15px;color:#14284a}
+.section-subtitle{font-size:13px;color:#68758a;margin-top:-10px;margin-bottom:14px}
+.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
+.category{background:white;border:1px solid #e4e9f2;border-radius:12px;padding:16px 10px;text-align:center;cursor:pointer;font-weight:bold;box-shadow:0 3px 12px #1720330a;transition:.2s}
+.category:hover,.category.active{background:#174b83;color:white;transform:translateY(-2px)}
+.category .emoji{display:block;font-size:27px;margin-bottom:6px}
+.filter-row{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+.filter-row select{padding:11px;border:1px solid #d5ddeb;border-radius:9px;background:white;font-size:15px;max-width:100%}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:15px}
+.service-card{background:white;border:1px solid #e5eaf2;border-radius:13px;padding:17px;box-shadow:0 3px 12px #1720330a;display:flex;flex-direction:column;position:relative}
+.bank-logo{width:58px;height:58px;object-fit:contain;margin-bottom:10px;border-radius:9px;background:#fff}
+.service-card h3{font-size:18px;color:#173e70;margin-bottom:5px;padding-right:28px}
+.service-card p{font-size:14px;color:#596579;flex:1}
+.service-card .tag{font-size:12px;color:#174b83;background:#eaf2ff;padding:4px 9px;border-radius:20px;display:inline-block;margin:10px 0;width:max-content}
+.service-card a.visit-link{display:block;text-align:center;background:#174b83;color:white;text-decoration:none;padding:10px;border-radius:8px;font-weight:bold;margin-top:8px}
+.service-card a.visit-link:hover{background:#102e55}
+.favorite-btn{position:absolute;right:13px;top:13px;border:1px solid #e5eaf2;background:#fff;border-radius:8px;padding:5px 9px;font-size:20px;cursor:pointer;color:#8993a4}
+.favorite-btn.saved{color:#e7a500;background:#fff8df}
+.empty{text-align:center;background:white;padding:25px;border-radius:12px;color:#667085;grid-column:1/-1}
+.notice{background:#fff8df;border-left:4px solid #f0b900;padding:14px;border-radius:8px;margin:25px 0;font-size:14px}
+.section-heading-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.clear-btn{border:0;background:#eaf2ff;color:#174b83;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:bold}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tool-card{background:white;border:1px solid #e1e7f0;border-radius:14px;padding:18px;box-shadow:0 3px 12px #1720330a}
+.tool-card h3{color:#174b83;margin-bottom:8px}
+.tool-card p{font-size:14px;color:#667085;margin-bottom:12px}
+.tool-card label{display:block;font-size:14px;font-weight:bold;margin:10px 0 5px}
+.tool-card input{width:100%;padding:10px;border:1px solid #d5ddeb;border-radius:8px;background:white}
+.tool-settings{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tool-btn{width:100%;border:0;background:#174b83;color:white;padding:12px;border-radius:8px;font-weight:bold;margin-top:14px;cursor:pointer}
+.tool-btn:hover{background:#102e55}
+.tool-download{display:none;text-align:center;background:#e9f8ee;color:#16723b;padding:11px;border-radius:8px;margin-top:12px;text-decoration:none;font-weight:bold}
+.tool-status{font-size:13px;color:#174b83;margin-top:10px;overflow-wrap:anywhere}
+footer{background:#101b35;color:#dce8ff;text-align:center;padding:25px 15px;margin-top:40px}
+footer strong{color:#ffd43b}
+footer p{font-size:13px;margin-top:5px}
+@media(max-width:600px){
+.hero h1{font-size:25px}
+.logo{font-size:20px}
+.search-area{flex-direction:column}
+.search-area button{width:100%}
+.tools-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">AMAN <span>DIGITAL INDIA</span></div>
+    <small>आपकी डिजिटल जानकारी, एक ही जगह</small>
+  </div>
+  <div class="hero">
+    <h1>भारत की जरूरी वेबसाइट्स एक ही जगह</h1>
+    <p>सरकारी सेवाएँ, बैंकिंग, शिक्षा, नौकरी, गैस, शॉपिंग और अन्य उपयोगी लिंक खोजें।</p>
+    <div class="search-area">
+      <input id="searchInput" type="search" placeholder="वेबसाइट या सेवा खोजें... जैसे SBI, Aadhaar, नौकरी">
+      <button onclick="searchServices()">Search</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <h2 class="section-title">सभी कैटेगरी</h2>
+  <div class="category-grid" id="categoryGrid">
+    <button class="category active" data-category="All"><span class="emoji">🌐</span>सभी सेवाएँ</button>
+    <button class="category" data-category="सरकारी सेवाएँ"><span class="emoji">🏛️</span>सरकारी सेवाएँ</button>
+    <button class="category" data-category="Documents"><span class="emoji">📄</span>Documents</button>
+    <button class="category" data-category="Gas Connection"><span class="emoji">🔥</span>Gas Connection</button>
+    <button class="category" data-category="Shopping"><span class="emoji">🛍️</span>Shopping</button>
+    <button class="category" data-category="Recharge & Bills"><span class="emoji">📱</span>Recharge & Bills</button>
+    <button class="category" data-category="Banking"><span class="emoji">🏦</span>Banking</button>
+    <button class="category" data-category="Education"><span class="emoji">🎓</span>Education</button>
+    <button class="category" data-category="Jobs & Career"><span class="emoji">💼</span>Jobs & Career</button>
+    <button class="category" data-category="Travel"><span class="emoji">🚆</span>Travel</button>
+    <button class="category" data-category="Health"><span class="emoji">🏥</span>Health</button>
+    <button class="category" data-category="Farmer Services"><span class="emoji">🌾</span>Farmer Services</button>
+    <button class="category" data-category="Cyber Safety"><span class="emoji">🔐</span>Cyber Safety</button>
+  </div>
+
+  <h2 class="section-title">उपयोगी वेबसाइट्स</h2>
+  <div class="filter-row">
+    <select id="categoryFilter" aria-label="कैटेगरी चुनें">
+      <option value="All">सभी कैटेगरी</option>
+      <option value="सरकारी सेवाएँ">सरकारी सेवाएँ</option>
+      <option value="Documents">Documents</option>
+      <option value="Gas Connection">Gas Connection</option>
+      <option value="Shopping">Shopping</option>
+      <option value="Recharge & Bills">Recharge & Bills</option>
+      <option value="Banking">Banking</option>
+      <option value="Education">Education</option>
+      <option value="Jobs & Career">Jobs & Career</option>
+      <option value="Travel">Travel</option>
+      <option value="Health">Health</option>
+      <option value="Farmer Services">Farmer Services</option>
+      <option value="Cyber Safety">Cyber Safety</option>
+    </select>
+    <select id="statusFilter" aria-label="लिंक की सूची चुनें"><option value="All">सभी वेबसाइट</option><option value="Favorites">मेरे Favorite</option><option value="History">Recently Viewed</option></select>
+<button class="category" onclick="resetFilters()">सभी लिंक दिखाएँ</button>
+  </div>
+
+  <div class="results" id="results"></div>
+
+  <h2 class="section-title">🖥️ Cyber Cafe Tools</h2>
+  <p class="section-subtitle">सरकारी फॉर्म, नौकरी आवेदन और ऑनलाइन दस्तावेजों के लिए उपयोगी टूल।</p>
+
+  <div class="tools-grid">
+
+    <div class="tool-card">
+      <h3>📸 Photo Resize for Government Forms</h3>
+      <p>फोटो का Pixel और KB कम करके JPG फाइल बनाएँ।</p>
+
+      <label for="photoFile">अपनी फोटो चुनें</label>
+      <input type="file" id="photoFile" accept="image/jpeg,image/png,image/webp">
+
+      <div class="tool-settings">
+        <div>
+          <label for="photoWidth">Width (Pixel)</label>
+          <input type="number" id="photoWidth" value="200" min="1" max="5000">
+        </div>
+        <div>
+          <label for="photoHeight">Height (Pixel)</label>
+          <input type="number" id="photoHeight" value="230" min="1" max="5000">
+        </div>
+      </div>
+
+      <label for="photoKB">Maximum File Size (KB)</label>
+      <input type="number" id="photoKB" value="50" min="1">
+
+      <button class="tool-btn" onclick="resizeFormImage('photo')">Photo Resize करें</button>
+      <div class="tool-status" id="photoStatus" aria-live="polite"></div>
+      <a class="tool-download" id="photoDownload" download="resized-photo.jpg">Download Photo</a>
+    </div>
+
+    <div class="tool-card">
+      <h3>✍️ Signature Resize</h3>
+      <p>सरकारी आवेदन के लिए हस्ताक्षर की इमेज तैयार करें।</p>
+
+      <label for="signFile">Signature Image चुनें</label>
+      <input type="file" id="signFile" accept="image/jpeg,image/png,image/webp">
+
+      <div class="tool-settings">
+        <div>
+          <label for="signWidth">Width (Pixel)</label>
+          <input type="number" id="signWidth" value="140" min="1" max="5000">
+        </div>
+        <div>
+          <label for="signHeight">Height (Pixel)</label>
+          <input type="number" id="signHeight" value="60" min="1" max="5000">
+        </div>
+      </div>
+
+      <label for="signKB">Maximum File Size (KB)</label>
+      <input type="number" id="signKB" value="20" min="1">
+
+      <button class="tool-btn" onclick="resizeFormImage('sign')">Signature Resize करें</button>
+      <div class="tool-status" id="signStatus" aria-live="polite"></div>
+      <a class="tool-download" id="signDownload" download="resized-signature.jpg">Download Signature</a>
+    </div>
+
+  </div>
+
+  <div class="notice">
+    <strong>फोटो/सिग्नेचर टूल की जानकारी:</strong>
+    फोटो आपके इसी ब्राउज़र में प्रोसेस होती है, किसी सर्वर पर अपलोड नहीं होती।
+    दिए गए Pixel और KB केवल शुरुआती उदाहरण हैं। हर सरकारी फॉर्म की सीमा अलग हो सकती है।
+    फोटो JPG में बदली जाएगी; पारदर्शी PNG का बैकग्राउंड सफेद हो सकता है।
+    डाउनलोड की गई फाइल को अपलोड करने से पहले जाँच लें।
+  </div>
+
+  <div class="notice">
+    <strong>महत्वपूर्ण सूचना:</strong>
+    AMAN DIGITAL INDIA एक स्वतंत्र जानकारी और उपयोगी लिंक डायरेक्टरी है।
+    यह कोई सरकारी वेबसाइट नहीं है। आवेदन, भुगतान या व्यक्तिगत जानकारी देने से पहले
+    संबंधित आधिकारिक वेबसाइट की जाँच करें।
+  </div>
+
+</main>
+
+<footer>
+  <strong>AMAN DIGITAL INDIA</strong>
+  <p>Useful Digital Services for Everyone in India</p>
+  <p>सरकारी और अन्य सेवाओं के आधिकारिक लिंक एक जगह।</p>
+  <p>© 2026 AMAN DIGITAL INDIA. All Rights Reserved.</p>
+</footer>
+
+<script>
+const services = [
+{name:"UMANG",category:"सरकारी सेवाएँ",url:"https://web.umang.gov.in/",description:"कई सरकारी सेवाओं का डिजिटल प्लेटफॉर्म",keywords:"umang सरकारी सेवा government"},
+{name:"National Portal of India",category:"सरकारी सेवाएँ",url:"https://www.india.gov.in/",description:"भारत सरकार की राष्ट्रीय पोर्टल",keywords:"india government भारत सरकार"},
+{name:"myScheme",category:"सरकारी सेवाएँ",url:"https://www.myscheme.gov.in/",description:"सरकारी योजनाओं की जानकारी",keywords:"scheme yojana योजना सरकारी"},
+{name:"MyGov India",category:"सरकारी सेवाएँ",url:"https://www.mygov.in/",description:"सरकारी भागीदारी और अपडेट",keywords:"mygov government"},
+{name:"CPGRAMS",category:"सरकारी सेवाएँ",url:"https://pgportal.gov.in/",description:"सरकारी विभागों में शिकायत दर्ज करें",keywords:"complaint शिकायत pg portal"},
+{name:"DigiLocker",category:"Documents",url:"https://www.digilocker.gov.in/",description:"डिजिटल दस्तावेज सुरक्षित रखें",keywords:"document certificate digilocker"},
+{name:"Aadhaar UIDAI",category:"Documents",url:"https://uidai.gov.in/",description:"आधार से जुड़ी आधिकारिक सेवाएँ",keywords:"aadhaar aadhar आधार uidai"},
+{name:"Income Tax e-Filing",category:"Documents",url:"https://www.incometax.gov.in/",description:"इनकम टैक्स और ITR सेवाएँ",keywords:"income tax itr pan आयकर"},
+{name:"Voters Services",category:"Documents",url:"https://voters.eci.gov.in/",description:"वोटर ID और चुनाव संबंधी सेवाएँ",keywords:"voter id मतदाता चुनाव"},
+{name:"Passport Seva",category:"Documents",url:"https://www.passportindia.gov.in/",description:"पासपोर्ट आवेदन और सेवाएँ",keywords:"passport पासपोर्ट"},
+{name:"Parivahan",category:"Documents",url:"https://parivahan.gov.in/",description:"ड्राइविंग लाइसेंस और वाहन सेवाएँ",keywords:"driving licence dl vehicle rc गाड़ी"},
+{name:"Indane Gas",category:"Gas Connection",url:"https://indane.co.in/",description:"Indane LPG गैस सेवाएँ",keywords:"indane gas cylinder"},
+{name:"Bharatgas",category:"Gas Connection",url:"https://my.ebharatgas.com/",description:"Bharatgas बुकिंग और सेवाएँ",keywords:"bharat gas cylinder"},
+{name:"HP Gas",category:"Gas Connection",url:"https://myhpgas.in/",description:"HP गैस ऑनलाइन सेवाएँ",keywords:"hp gas cylinder"},
+{name:"PM Ujjwala Yojana",category:"Gas Connection",url:"https://www.pmuy.gov.in/",description:"प्रधानमंत्री उज्ज्वला योजना की जानकारी",keywords:"ujjwala yojana gas"},
+{name:"Amazon India",category:"Shopping",url:"https://www.amazon.in/",description:"ऑनलाइन खरीदारी",keywords:"shopping सामान amazon"},
+{name:"Flipkart",category:"Shopping",url:"https://www.flipkart.com/",description:"ऑनलाइन शॉपिंग प्लेटफॉर्म",keywords:"shopping flipkart"},
+{name:"Meesho",category:"Shopping",url:"https://www.meesho.com/",description:"ऑनलाइन शॉपिंग और उत्पाद",keywords:"meesho shopping"},
+{name:"Myntra",category:"Shopping",url:"https://www.myntra.com/",description:"फैशन और कपड़ों की खरीदारी",keywords:"fashion clothes कपड़े"},
+{name:"AJIO",category:"Shopping",url:"https://www.ajio.com/",description:"फैशन और लाइफस्टाइल शॉपिंग",keywords:"ajio fashion"},
+{name:"BSES Delhi",category:"Recharge & Bills",url:"https://www.bsesdelhi.com/",description:"दिल्ली बिजली बिल और सेवाएँ",keywords:"electricity bill बिजली"},
+{name:"Paytm",category:"Recharge & Bills",url:"https://paytm.com/",description:"रिचार्ज और बिल भुगतान",keywords:"paytm recharge bill"},
+{name:"PhonePe",category:"Recharge & Bills",url:"https://www.phonepe.com/",description:"डिजिटल पेमेंट और रिचार्ज",keywords:"phonepe payment upi"},
+{name:"Google Pay",category:"Recharge & Bills",url:"https://pay.google.com/",description:"डिजिटल पेमेंट सेवाएँ",keywords:"google pay gpay upi"},
+{name:"NPCI",category:"Recharge & Bills",url:"https://www.npci.org.in/",description:"UPI और डिजिटल पेमेंट नेटवर्क",keywords:"npci upi payment"},
+
+{name:"State Bank of India (SBI)",category:"Banking",url:"https://sbi.bank.in/",description:"SBI की आधिकारिक बैंकिंग वेबसाइट",keywords:"sbi state bank of india बैंक",logo:"https://www.google.com/s2/favicons?domain=sbi.bank.in&sz=128"},
+{name:"HDFC Bank",category:"Banking",url:"https://www.hdfcbank.com/",description:"HDFC बैंक की आधिकारिक वेबसाइट",keywords:"hdfc bank बैंक",logo:"https://www.google.com/s2/favicons?domain=hdfcbank.com&sz=128"},
+{name:"Indian Overseas Bank (IOB)",category:"Banking",url:"https://www.iob.bank.in/",description:"Indian Overseas Bank की आधिकारिक वेबसाइट",keywords:"iob indian overseas bank बैंक",logo:"https://www.google.com/s2/favicons?domain=iob.bank.in&sz=128"},
+{name:"Reserve Bank of India (RBI)",category:"Banking",url:"https://www.rbi.org.in/",description:"भारतीय रिजर्व बैंक की वेबसाइट",keywords:"rbi reserve bank india",logo:"https://www.google.com/s2/favicons?domain=rbi.org.in&sz=128"},
+
+{name:"EPFO",category:"Jobs & Career",url:"https://www.epfindia.gov.in/",description:"PF और कर्मचारी भविष्य निधि सेवाएँ",keywords:"epfo pf pension नौकरी"},
+{name:"National Career Service",category:"Jobs & Career",url:"https://www.ncs.gov.in/",description:"नौकरी और रोजगार सेवाएँ",keywords:"job rojgar employment नौकरी"},
+{name:"SSC",category:"Jobs & Career",url:"https://ssc.gov.in/",description:"SSC भर्ती और परीक्षा जानकारी",keywords:"ssc recruitment नौकरी"},
+{name:"UPSC",category:"Jobs & Career",url:"https://upsc.gov.in/",description:"UPSC परीक्षा और भर्ती जानकारी",keywords:"upsc civil services"},
+{name:"NTA",category:"Education",url:"https://nta.ac.in/",description:"राष्ट्रीय परीक्षा एजेंसी",keywords:"nta exam परीक्षा"},
+{name:"National Scholarship Portal",category:"Education",url:"https://scholarships.gov.in/",description:"छात्रवृत्ति आवेदन और जानकारी",keywords:"scholarship छात्रवृत्ति"},
+{name:"IRCTC",category:"Travel",url:"https://www.irctc.co.in/",description:"रेलवे टिकट बुकिंग",keywords:"train ticket railway रेल"},
+{name:"Indian Railways",category:"Travel",url:"https://indianrailways.gov.in/",description:"भारतीय रेलवे की आधिकारिक वेबसाइट",keywords:"railway train रेल"},
+{name:"RedBus",category:"Travel",url:"https://www.redbus.in/",description:"बस टिकट बुकिंग",keywords:"bus ticket यात्रा"},
+{name:"ABHA Health ID",category:"Health",url:"https://abha.abdm.gov.in/",description:"आयुष्मान भारत हेल्थ अकाउंट",keywords:"abha health आयुष्मान"},
+{name:"eSanjeevani",category:"Health",url:"https://esanjeevani.mohfw.gov.in/",description:"ऑनलाइन स्वास्थ्य परामर्श",keywords:"doctor online health डॉक्टर"},
+{name:"PM-KISAN",category:"Farmer Services",url:"https://pmkisan.gov.in/",description:"किसान सम्मान निधि योजना",keywords:"farmer kisan किसान"},
+{name:"Cyber Crime Portal",category:"Cyber Safety",url:"https://cybercrime.gov.in/",description:"साइबर अपराध की शिकायत दर्ज करें",keywords:"cyber crime online fraud ठगी"},
+{name:"National Consumer Helpline",category:"Cyber Safety",url:"https://consumerhelpline.gov.in/",description:"उपभोक्ता शिकायत और सहायता",keywords:"consumer complaint ग्राहक शिकायत"},
+{name:"National Government Services Portal",category:"सरकारी सेवाएँ",url:"https://services.india.gov.in/",description:"केंद्र और राज्य सरकार की ऑनलाइन सेवाएँ",keywords:"government services citizen"},
+{name:"Integrated Government Online Directory",category:"सरकारी सेवाएँ",url:"https://goidirectory.gov.in/",description:"सरकारी विभागों और वेबसाइटों की आधिकारिक डायरेक्टरी",keywords:"government directory"},
+{name:"Digital India",category:"सरकारी सेवाएँ",url:"https://www.digitalindia.gov.in/",description:"डिजिटल इंडिया कार्यक्रम की जानकारी",keywords:"digital india"},
+{name:"Press Information Bureau",category:"सरकारी सेवाएँ",url:"https://pib.gov.in/",description:"सरकारी प्रेस विज्ञप्तियाँ और आधिकारिक अपडेट",keywords:"pib news"},
+{name:"e-Gazette of India",category:"सरकारी सेवाएँ",url:"https://egazette.gov.in/",description:"भारत सरकार की आधिकारिक राजपत्र अधिसूचनाएँ",keywords:"gazette notification"},
+{name:"RTI Online",category:"सरकारी सेवाएँ",url:"https://rtionline.gov.in/",description:"केंद्र सरकार के मंत्रालयों में RTI आवेदन",keywords:"rti सूचना"},
+{name:"National Data Portal",category:"सरकारी सेवाएँ",url:"https://www.data.gov.in/",description:"सरकारी ओपन डेटा और डेटासेट",keywords:"open data"},
+{name:"India Code",category:"सरकारी सेवाएँ",url:"https://www.indiacode.nic.in/",description:"भारत के कानून और अधिनियम",keywords:"law acts"},
+{name:"eCourts Services",category:"सरकारी सेवाएँ",url:"https://ecourts.gov.in/",description:"अदालतों और केस से जुड़ी सेवाएँ",keywords:"court case"},
+{name:"National Legal Services Authority",category:"सरकारी सेवाएँ",url:"https://nalsa.gov.in/",description:"मुफ्त कानूनी सहायता की जानकारी",keywords:"legal aid"},
+{name:"Central Vigilance Commission",category:"सरकारी सेवाएँ",url:"https://cvc.gov.in/",description:"भ्रष्टाचार संबंधी सतर्कता और शिकायत जानकारी",keywords:"vigilance"},
+{name:"Lokpal of India",category:"सरकारी सेवाएँ",url:"https://lokpal.gov.in/",description:"लोकपाल संस्था की आधिकारिक वेबसाइट",keywords:"lokpal"},
+{name:"Election Commission of India",category:"सरकारी सेवाएँ",url:"https://www.eci.gov.in/",description:"चुनाव आयोग की आधिकारिक जानकारी",keywords:"election"},
+{name:"MeriPehchaan",category:"सरकारी सेवाएँ",url:"https://meripehchaan.gov.in/",description:"सरकारी सेवाओं के लिए राष्ट्रीय सिंगल साइन-ऑन",keywords:"login"},
+{name:"Sanchar Saathi",category:"Cyber Safety",url:"https://sancharsaathi.gov.in/",description:"मोबाइल कनेक्शन और खोए फोन से जुड़ी सेवाएँ",keywords:"mobile sim lost phone"},
+{name:"CERT-In",category:"Cyber Safety",url:"https://www.cert-in.org.in/",description:"साइबर सुरक्षा अलर्ट और सलाह",keywords:"cyber security"},
+{name:"Indian Cyber Crime Coordination Centre",category:"Cyber Safety",url:"https://i4c.mha.gov.in/",description:"साइबर अपराध रोकथाम की जानकारी",keywords:"cyber crime"},
+{name:"National Consumer Disputes Redressal Commission",category:"Cyber Safety",url:"https://ncdrc.nic.in/",description:"उपभोक्ता विवाद निवारण आयोग",keywords:"consumer"},
+{name:"Bureau of Indian Standards",category:"सरकारी सेवाएँ",url:"https://www.bis.gov.in/",description:"उत्पाद मानक और BIS सेवाएँ",keywords:"standards"},
+{name:"GeM Government e Marketplace",category:"सरकारी सेवाएँ",url:"https://gem.gov.in/",description:"सरकारी खरीद और विक्रेता पोर्टल",keywords:"gem seller"},
+{name:"MCA21",category:"सरकारी सेवाएँ",url:"https://www.mca.gov.in/",description:"कंपनी और LLP से जुड़ी सेवाएँ",keywords:"company mca"},
+{name:"Startup India",category:"सरकारी सेवाएँ",url:"https://www.startupindia.gov.in/",description:"स्टार्टअप पंजीकरण और सहायता जानकारी",keywords:"startup"},
+{name:"Udyam Registration",category:"सरकारी सेवाएँ",url:"https://udyamregistration.gov.in/",description:"MSME उद्यम पंजीकरण",keywords:"msme udyam"},
+{name:"National Single Window System",category:"सरकारी सेवाएँ",url:"https://www.nsws.gov.in/",description:"व्यवसाय अनुमतियों और मंजूरियों की सुविधा",keywords:"business approvals"},
+{name:"GST Portal",category:"Documents",url:"https://www.gst.gov.in/",description:"GST रिटर्न और कर सेवाएँ",keywords:"gst tax"},
+{name:"TRAI",category:"सरकारी सेवाएँ",url:"https://www.trai.gov.in/",description:"दूरसंचार और प्रसारण नियामक जानकारी",keywords:"telecom"},
+{name:"DoT India",category:"सरकारी सेवाएँ",url:"https://dot.gov.in/",description:"दूरसंचार विभाग की सेवाएँ और नीतियाँ",keywords:"telecom department"},
+{name:"India Post",category:"सरकारी सेवाएँ",url:"https://www.indiapost.gov.in/",description:"डाक, बचत और पार्सल सेवाएँ",keywords:"post parcel"},
+{name:"Post Office Savings",category:"Banking",url:"https://www.indiapost.gov.in/Financial/Pages/Content/Post-Office-Saving-Schemes.aspx",description:"डाकघर बचत योजनाओं की जानकारी",keywords:"post office savings"},
+{name:"RBI Sachet",category:"Banking",url:"https://sachet.rbi.org.in/",description:"वित्तीय संस्थाओं से जुड़ी शिकायत और जानकारी",keywords:"finance complaint"},
+{name:"SEBI",category:"Banking",url:"https://www.sebi.gov.in/",description:"पूंजी बाजार नियामक और निवेशक जानकारी",keywords:"sebi investment"},
+{name:"NSE India",category:"Banking",url:"https://www.nseindia.com/",description:"नेशनल स्टॉक एक्सचेंज की वेबसाइट",keywords:"stock market"},
+{name:"BSE India",category:"Banking",url:"https://www.bseindia.com/",description:"बॉम्बे स्टॉक एक्सचेंज की वेबसाइट",keywords:"stock market"},
+{name:"IRDAI",category:"Banking",url:"https://irdai.gov.in/",description:"बीमा क्षेत्र का नियामक",keywords:"insurance"},
+{name:"PFRDA",category:"Banking",url:"https://www.pfrda.org.in/",description:"पेंशन नियामक और NPS जानकारी",keywords:"pension nps"},
+{name:"NPS CRA",category:"Banking",url:"https://www.npscra.nsdl.co.in/",description:"राष्ट्रीय पेंशन प्रणाली सेवाएँ",keywords:"nps pension"},
+{name:"National Savings Institute",category:"Banking",url:"https://www.nsiindia.gov.in/",description:"राष्ट्रीय बचत योजनाओं की जानकारी",keywords:"savings"},
+{name:"EPFO Member Portal",category:"Jobs & Career",url:"https://unifiedportal-mem.epfindia.gov.in/",description:"EPF सदस्य लॉगिन और सेवाएँ",keywords:"epf member pf"},
+{name:"EPFO Passbook",category:"Jobs & Career",url:"https://passbook.epfindia.gov.in/",description:"EPF पासबुक देखने की सुविधा",keywords:"epf passbook"},
+{name:"ESIC",category:"Health",url:"https://www.esic.gov.in/",description:"कर्मचारी राज्य बीमा सेवाएँ",keywords:"esic insurance"},
+{name:"e-Shram",category:"Jobs & Career",url:"https://eshram.gov.in/",description:"असंगठित श्रमिकों का राष्ट्रीय पोर्टल",keywords:"worker labour"},
+{name:"National Apprenticeship Promotion Scheme",category:"Jobs & Career",url:"https://www.apprenticeshipindia.gov.in/",description:"अप्रेंटिसशिप और प्रशिक्षण अवसर",keywords:"apprenticeship"},
+{name:"Skill India Digital Hub",category:"Education",url:"https://www.skillindiadigital.gov.in/",description:"कौशल प्रशिक्षण और कोर्स",keywords:"skill training"},
+{name:"CBSE",category:"Education",url:"https://www.cbse.gov.in/",description:"CBSE बोर्ड और परीक्षा सेवाएँ",keywords:"cbse board"},
+{name:"Central Board of Secondary Education Results",category:"Education",url:"https://results.cbse.nic.in/",description:"CBSE परीक्षा परिणाम",keywords:"cbse result"},
+{name:"NCERT",category:"Education",url:"https://ncert.nic.in/",description:"स्कूली पाठ्यपुस्तकें और शैक्षिक सामग्री",keywords:"ncert books"},
+{name:"ePathshala",category:"Education",url:"https://epathshala.nic.in/",description:"डिजिटल पाठ्यपुस्तकें और अध्ययन सामग्री",keywords:"books study"},
+{name:"DIKSHA",category:"Education",url:"https://diksha.gov.in/",description:"स्कूल शिक्षा के डिजिटल संसाधन",keywords:"diksha learning"},
+{name:"SWAYAM",category:"Education",url:"https://swayam.gov.in/",description:"ऑनलाइन पाठ्यक्रम और शिक्षा",keywords:"swayam course"},
+{name:"SWAYAM Prabha",category:"Education",url:"https://swayamprabha.gov.in/",description:"शैक्षिक DTH चैनल",keywords:"education tv"},
+{name:"AICTE",category:"Education",url:"https://www.aicte-india.org/",description:"तकनीकी शिक्षा और संस्थान संबंधी जानकारी",keywords:"aicte technical"},
+{name:"UGC",category:"Education",url:"https://www.ugc.gov.in/",description:"विश्वविद्यालय अनुदान आयोग",keywords:"ugc university"},
+{name:"IGNOU",category:"Education",url:"https://www.ignou.ac.in/",description:"दूरस्थ और ऑनलाइन उच्च शिक्षा",keywords:"ignou distance"},
+{name:"National Institute of Open Schooling",category:"Education",url:"https://www.nios.ac.in/",description:"ओपन स्कूल शिक्षा और परीक्षाएँ",keywords:"nios open school"},
+{name:"AISHE",category:"Education",url:"https://aishe.gov.in/",description:"उच्च शिक्षा संस्थानों का सर्वेक्षण",keywords:"higher education"},
+{name:"Shodhganga",category:"Education",url:"https://shodhganga.inflibnet.ac.in/",description:"शोध प्रबंध और अकादमिक संग्रह",keywords:"research thesis"},
+{name:"National Digital Library of India",category:"Education",url:"https://ndl.iitkgp.ac.in/",description:"डिजिटल शैक्षिक पुस्तकालय",keywords:"digital library"},
+{name:"NIRF",category:"Education",url:"https://www.nirfindia.org/",description:"शैक्षणिक संस्थानों की रैंकिंग",keywords:"college ranking"},
+{name:"UPSC Online",category:"Jobs & Career",url:"https://upsconline.nic.in/",description:"UPSC ऑनलाइन आवेदन और परीक्षा सेवाएँ",keywords:"upsc apply"},
+{name:"Railway Recruitment Boards",category:"Jobs & Career",url:"https://www.rrbapply.gov.in/",description:"रेलवे भर्ती आवेदन पोर्टल",keywords:"railway recruitment"},
+{name:"IBPS",category:"Jobs & Career",url:"https://www.ibps.in/",description:"बैंकिंग भर्ती परीक्षाएँ",keywords:"bank jobs"},
+{name:"India Post GDS Online",category:"Jobs & Career",url:"https://indiapostgdsonline.gov.in/",description:"डाक विभाग GDS भर्ती आवेदन",keywords:"gds recruitment"},
+{name:"Employment News",category:"Jobs & Career",url:"https://employmentnews.gov.in/",description:"सरकारी नौकरी और रोजगार समाचार",keywords:"employment"},
+{name:"National Health Authority",category:"Health",url:"https://nha.gov.in/",description:"आयुष्मान भारत और स्वास्थ्य योजनाएँ",keywords:"health scheme"},
+{name:"Ayushman Bharat PM-JAY",category:"Health",url:"https://pmjay.gov.in/",description:"आयुष्मान भारत योजना की जानकारी",keywords:"ayushman"},
+{name:"ABDM",category:"Health",url:"https://abdm.gov.in/",description:"आयुष्मान भारत डिजिटल मिशन",keywords:"digital health"},
+{name:"CoWIN",category:"Health",url:"https://www.cowin.gov.in/",description:"टीकाकरण से जुड़ा सरकारी पोर्टल",keywords:"vaccination"},
+{name:"National Health Mission",category:"Health",url:"https://nhm.gov.in/",description:"राष्ट्रीय स्वास्थ्य मिशन",keywords:"health mission"},
+{name:"Central Government Health Scheme",category:"Health",url:"https://cghs.gov.in/",description:"केंद्रीय सरकारी कर्मचारियों की स्वास्थ्य सेवाएँ",keywords:"cghs"},
+{name:"Food Safety and Standards Authority of India",category:"Health",url:"https://www.fssai.gov.in/",description:"खाद्य सुरक्षा और लाइसेंस संबंधी जानकारी",keywords:"food safety"},
+{name:"Indian Council of Medical Research",category:"Health",url:"https://www.icmr.gov.in/",description:"चिकित्सा अनुसंधान संस्थान",keywords:"medical research"},
+{name:"Ministry of AYUSH",category:"Health",url:"https://ayush.gov.in/",description:"आयुष मंत्रालय की जानकारी",keywords:"ayush"},
+{name:"PM Fasal Bima Yojana",category:"Farmer Services",url:"https://pmfby.gov.in/",description:"फसल बीमा योजना",keywords:"crop insurance"},
+{name:"Soil Health Card",category:"Farmer Services",url:"https://soilhealth.dac.gov.in/",description:"मिट्टी की सेहत और कार्ड सेवाएँ",keywords:"soil farmer"},
+{name:"e-NAM",category:"Farmer Services",url:"https://www.enam.gov.in/",description:"राष्ट्रीय कृषि बाजार",keywords:"mandi agriculture"},
+{name:"Agriculture Infrastructure Fund",category:"Farmer Services",url:"https://agriinfra.dac.gov.in/",description:"कृषि अवसंरचना वित्त सुविधा",keywords:"agriculture fund"},
+{name:"National Horticulture Board",category:"Farmer Services",url:"https://nhb.gov.in/",description:"बागवानी योजनाएँ और जानकारी",keywords:"horticulture"},
+{name:"Fertilizer Monitoring System",category:"Farmer Services",url:"https://fert.nic.in/",description:"उर्वरक विभाग की जानकारी",keywords:"fertilizer"},
+{name:"Central Ground Water Board",category:"Farmer Services",url:"https://cgwb.gov.in/",description:"भूजल संसाधन और जानकारी",keywords:"ground water"},
+{name:"VAHAN",category:"Travel",url:"https://vahan.parivahan.gov.in/",description:"वाहन पंजीकरण सेवाएँ",keywords:"vehicle rc"},
+{name:"SARATHI",category:"Travel",url:"https://sarathi.parivahan.gov.in/",description:"ड्राइविंग लाइसेंस सेवाएँ",keywords:"driving licence"},
+{name:"e-Challan",category:"Travel",url:"https://echallan.parivahan.gov.in/",description:"ट्रैफिक चालान जाँच और भुगतान",keywords:"traffic challan"},
+{name:"FASTag NETC",category:"Travel",url:"https://www.npci.org.in/what-we-do/netc-fastag/product-overview",description:"FASTag और टोल भुगतान जानकारी",keywords:"fastag toll"},
+{name:"National Highways Authority of India",category:"Travel",url:"https://nhai.gov.in/",description:"राष्ट्रीय राजमार्ग और NHAI सेवाएँ",keywords:"nhai highway"},
+{name:"Airports Authority of India",category:"Travel",url:"https://www.aai.aero/",description:"हवाई अड्डों और विमानन की जानकारी",keywords:"airport aviation"},
+{name:"DGCA",category:"Travel",url:"https://www.dgca.gov.in/",description:"नागरिक उड्डयन महानिदेशालय",keywords:"aviation"},
+{name:"National Train Enquiry System",category:"Travel",url:"https://enquiry.indianrail.gov.in/",description:"ट्रेन की स्थिति और पूछताछ",keywords:"train status"},
+{name:"India Meteorological Department",category:"सरकारी सेवाएँ",url:"https://mausam.imd.gov.in/",description:"मौसम पूर्वानुमान और चेतावनी",keywords:"weather"},
+{name:"Central Pollution Control Board",category:"सरकारी सेवाएँ",url:"https://cpcb.nic.in/",description:"वायु और पर्यावरण प्रदूषण संबंधी जानकारी",keywords:"pollution"},
+{name:"Bureau of Energy Efficiency",category:"सरकारी सेवाएँ",url:"https://beeindia.gov.in/",description:"ऊर्जा दक्षता और स्टार लेबल जानकारी",keywords:"energy"},
+{name:"National Disaster Management Authority",category:"सरकारी सेवाएँ",url:"https://ndma.gov.in/",description:"आपदा प्रबंधन और सुरक्षा जानकारी",keywords:"disaster"},
+{name:"Ministry of Environment Forest and Climate Change",category:"सरकारी सेवाएँ",url:"https://moef.gov.in/",description:"पर्यावरण, वन और जलवायु मंत्रालय",keywords:"environment"},
+{name:"Jal Jeevan Mission",category:"सरकारी सेवाएँ",url:"https://jaljeevanmission.gov.in/",description:"ग्रामीण पेयजल मिशन",keywords:"water"},
+{name:"Swachh Bharat Mission Gramin",category:"सरकारी सेवाएँ",url:"https://swachhbharatmission.ddws.gov.in/",description:"ग्रामीण स्वच्छता मिशन",keywords:"sanitation"},
+{name:"PM Awas Yojana Urban",category:"सरकारी सेवाएँ",url:"https://pmay-urban.gov.in/",description:"शहरी आवास योजना",keywords:"housing"},
+{name:"PMAY Gramin",category:"सरकारी सेवाएँ",url:"https://pmayg.nic.in/",description:"ग्रामीण आवास योजना",keywords:"housing rural"},
+{name:"National Social Assistance Programme",category:"सरकारी सेवाएँ",url:"https://nsap.nic.in/",description:"सामाजिक सहायता और पेंशन योजनाएँ",keywords:"pension welfare"},
+{name:"National Commission for Women",category:"सरकारी सेवाएँ",url:"https://ncw.nic.in/",description:"महिला सहायता और आयोग की जानकारी",keywords:"women"},
+{name:"Childline India / Mission Vatsalya",category:"सरकारी सेवाएँ",url:"https://wcd.gov.in/",description:"महिला एवं बाल विकास मंत्रालय की सेवाएँ",keywords:"child women"},
+{name:"Ministry of Tribal Affairs",category:"सरकारी सेवाएँ",url:"https://tribal.nic.in/",description:"जनजातीय कल्याण योजनाएँ",keywords:"tribal"},
+{name:"National Commission for Scheduled Castes",category:"सरकारी सेवाएँ",url:"https://ncsc.nic.in/",description:"अनुसूचित जाति आयोग",keywords:"commission"},
+{name:"National Commission for Backward Classes",category:"सरकारी सेवाएँ",url:"https://ncobc.nic.in/",description:"पिछड़ा वर्ग आयोग की जानकारी",keywords:"obc commission"},
+{name:"Delhi Government Portal",category:"सरकारी सेवाएँ",url:"https://delhi.gov.in/",description:"दिल्ली सरकार की आधिकारिक वेबसाइट",keywords:"delhi government"},
+{name:"Delhi e-District",category:"सरकारी सेवाएँ",url:"https://edistrict.delhigovt.nic.in/",description:"दिल्ली प्रमाणपत्र और नागरिक सेवाएँ",keywords:"delhi certificate"},
+{name:"Delhi Traffic Police",category:"Travel",url:"https://traffic.delhipolice.gov.in/",description:"दिल्ली ट्रैफिक पुलिस और चालान जानकारी",keywords:"delhi traffic"},
+{name:"Delhi Police",category:"Cyber Safety",url:"https://delhipolice.gov.in/",description:"दिल्ली पुलिस की आधिकारिक वेबसाइट",keywords:"police delhi"},
+{name:"Delhi Jal Board",category:"सरकारी सेवाएँ",url:"https://delhijalboard.delhi.gov.in/",description:"दिल्ली जल बोर्ड सेवाएँ",keywords:"water delhi"},
+{name:"Delhi Development Authority",category:"सरकारी सेवाएँ",url:"https://dda.gov.in/",description:"दिल्ली विकास प्राधिकरण सेवाएँ",keywords:"dda housing"},
+{name:"Delhi Metro Rail Corporation",category:"Travel",url:"https://delhimetrorail.com/",description:"दिल्ली मेट्रो की आधिकारिक वेबसाइट",keywords:"metro"},
+{name:"Delhi Transport Corporation",category:"Travel",url:"https://dtc.delhi.gov.in/",description:"दिल्ली बस परिवहन जानकारी",keywords:"bus dtc"},
+{name:"National Institute of Electronics and Information Technology",category:"Education",url:"https://www.nielit.gov.in/",description:"कंप्यूटर और डिजिटल कौशल परीक्षाएँ",keywords:"nielit computer"},
+{name:"Common Services Centres",category:"सरकारी सेवाएँ",url:"https://csc.gov.in/",description:"कॉमन सर्विस सेंटर की आधिकारिक वेबसाइट",keywords:"csc digital seva"},
+{name:"UIDAI MyAadhaar",category:"Documents",url:"https://myaadhaar.uidai.gov.in/",description:"आधार डाउनलोड और ऑनलाइन सेवाएँ",keywords:"aadhaar"},
+{name:"PAN Services Protean",category:"Documents",url:"https://www.protean-tinpan.com/",description:"PAN आवेदन और संबंधित सेवाएँ",keywords:"pan card"},
+{name:"UTIITSL PAN Services",category:"Documents",url:"https://www.pan.utiitsl.com/",description:"PAN कार्ड आवेदन सेवाएँ",keywords:"pan"},
+{name:"National Academic Depository",category:"Education",url:"https://nad.gov.in/",description:"शैक्षणिक पुरस्कारों का डिजिटल संग्रह",keywords:"academic certificate"},
+{name:"Indian Institute of Remote Sensing",category:"Education",url:"https://www.iirs.gov.in/",description:"रिमोट सेंसिंग शिक्षा और प्रशिक्षण",keywords:"space education"},
+{name:"ISRO",category:"Education",url:"https://www.isro.gov.in/",description:"भारतीय अंतरिक्ष अनुसंधान संगठन",keywords:"isro space"},
+{name:"National Centre for Seismology",category:"सरकारी सेवाएँ",url:"https://seismo.gov.in/",description:"भूकंप की जानकारी और निगरानी",keywords:"earthquake"},
+{name:"Geological Survey of India",category:"सरकारी सेवाएँ",url:"https://www.gsi.gov.in/",description:"भूवैज्ञानिक सर्वेक्षण और संसाधन",keywords:"geology"},
+{name:"Survey of India",category:"सरकारी सेवाएँ",url:"https://surveyofindia.gov.in/",description:"भारत का राष्ट्रीय सर्वेक्षण संगठन",keywords:"maps survey"},
+{name:"Ministry of External Affairs",category:"सरकारी सेवाएँ",url:"https://www.mea.gov.in/",description:"विदेश मंत्रालय और पासपोर्ट संबंधी जानकारी",keywords:"mea"},
+{name:"e-Visa India",category:"Travel",url:"https://indianvisaonline.gov.in/evisa/",description:"भारत का आधिकारिक ई-वीजा पोर्टल",keywords:"visa"},
+{name:"Incredible India",category:"Travel",url:"https://www.incredibleindia.gov.in/",description:"भारत पर्यटन की आधिकारिक वेबसाइट",keywords:"tourism"},
+{name:"Archaeological Survey of India",category:"सरकारी सेवाएँ",url:"https://asi.nic.in/",description:"ऐतिहासिक स्मारक और पुरातत्व जानकारी",keywords:"monuments history"},
+{name:"National Archives of India",category:"सरकारी सेवाएँ",url:"https://nationalarchives.nic.in/",description:"राष्ट्रीय अभिलेखागार और ऐतिहासिक दस्तावेज़",keywords:"archives"},
+{name:"Prasar Bharati",category:"सरकारी सेवाएँ",url:"https://prasarbharati.gov.in/",description:"सार्वजनिक प्रसारण संस्था",keywords:"broadcast"},
+{name:"Doordarshan",category:"सरकारी सेवाएँ",url:"https://ddindia.gov.in/",description:"दूरदर्शन की आधिकारिक वेबसाइट",keywords:"dd news"},
+{name:"All India Radio",category:"सरकारी सेवाएँ",url:"https://newsonair.gov.in/",description:"आकाशवाणी और समाचार सेवाएँ",keywords:"radio news"},
+{name:"National Portal of India - Know India",category:"सरकारी सेवाएँ",url:"https://knowindia.india.gov.in/",description:"भारत के बारे में आधिकारिक जानकारी",keywords:"know india"},
+{name:"Ministry of Home Affairs",category:"सरकारी सेवाएँ",url:"https://www.mha.gov.in/",description:"गृह मंत्रालय की आधिकारिक वेबसाइट",keywords:"home affairs"},
+{name:"Ministry of Finance",category:"Banking",url:"https://finmin.gov.in/",description:"वित्त मंत्रालय की जानकारी",keywords:"finance"},
+{name:"Controller General of Accounts",category:"Banking",url:"https://cga.nic.in/",description:"सरकारी लेखा और भुगतान जानकारी",keywords:"accounts"},
+{name:"Public Financial Management System",category:"Banking",url:"https://pfms.nic.in/",description:"सरकारी भुगतान और DBT स्थिति",keywords:"pfms dbt"},
+{name:"Bharat BillPay",category:"Recharge & Bills",url:"https://www.npci.org.in/what-we-do/bharat-billpay/product-overview",description:"बिल भुगतान नेटवर्क की जानकारी",keywords:"bill payment"},
+{name:"National Payments Corporation UPI",category:"Banking",url:"https://www.npci.org.in/what-we-do/upi/product-overview",description:"UPI की आधिकारिक जानकारी",keywords:"upi"},
+{name:"Punjab National Bank",category:"Banking",url:"https://www.pnbindia.in/",description:"पंजाब नेशनल बैंक की वेबसाइट",keywords:"pnb bank"},
+{name:"Bank of Baroda",category:"Banking",url:"https://www.bankofbaroda.in/",description:"बैंक ऑफ बड़ौदा की वेबसाइट",keywords:"bob bank"},
+{name:"Canara Bank",category:"Banking",url:"https://canarabank.com/",description:"केनरा बैंक की वेबसाइट",keywords:"canara bank"},
+{name:"Union Bank of India",category:"Banking",url:"https://www.unionbankofindia.co.in/",description:"यूनियन बैंक की वेबसाइट",keywords:"union bank"},
+{name:"Bank of India",category:"Banking",url:"https://bankofindia.co.in/",description:"बैंक ऑफ इंडिया की वेबसाइट",keywords:"boi bank"},
+{name:"Central Bank of India",category:"Banking",url:"https://www.centralbankofindia.co.in/",description:"सेंट्रल बैंक ऑफ इंडिया की वेबसाइट",keywords:"central bank"},
+{name:"Indian Bank",category:"Banking",url:"https://www.indianbank.in/",description:"इंडियन बैंक की वेबसाइट",keywords:"indian bank"},
+{name:"IDBI Bank",category:"Banking",url:"https://www.idbibank.in/",description:"IDBI बैंक की वेबसाइट",keywords:"idbi"},
+{name:"National Bank for Agriculture and Rural Development",category:"Banking",url:"https://www.nabard.org/",description:"कृषि और ग्रामीण विकास बैंक",keywords:"nabard"},
+{name:"Small Industries Development Bank of India",category:"Banking",url:"https://www.sidbi.in/",description:"MSME वित्त और विकास बैंक",keywords:"sidbi"},
+{name:"Export Import Bank of India",category:"Banking",url:"https://www.eximbankindia.in/",description:"निर्यात-आयात वित्त सेवाएँ",keywords:"exim bank"},
+{name:"Life Insurance Corporation of India",category:"Banking",url:"https://licindia.in/",description:"LIC की आधिकारिक वेबसाइट",keywords:"lic insurance"},
+{name:"General Insurance Corporation of India",category:"Banking",url:"https://www.gicre.in/",description:"सामान्य बीमा क्षेत्र की जानकारी",keywords:"gic insurance"},
+{name:"National Insurance Company",category:"Banking",url:"https://nationalinsurance.nic.co.in/",description:"राष्ट्रीय बीमा कंपनी",keywords:"insurance"},
+{name:"New India Assurance",category:"Banking",url:"https://www.newindia.co.in/",description:"न्यू इंडिया एश्योरेंस की वेबसाइट",keywords:"insurance"},
+{name:"United India Insurance",category:"Banking",url:"https://uiic.co.in/",description:"यूनाइटेड इंडिया इंश्योरेंस",keywords:"insurance"},
+{name:"Oriental Insurance",category:"Banking",url:"https://orientalinsurance.org.in/",description:"ओरिएंटल इंश्योरेंस वेबसाइट",keywords:"insurance"}
+];
+
+let selectedCategory = "All";
+
+function readStorage(key){
+  try{return JSON.parse(localStorage.getItem(key)) || [];}
+  catch(error){return [];}
+}
+
+function saveStorage(key,value){
+  try{localStorage.setItem(key,JSON.stringify(value));}
+  catch(error){console.warn("Browser storage unavailable",error);}
+}
+
+function canonicalWebsiteKey(rawUrl){
+  try{
+    const parsed = new URL(rawUrl);
+    const host = parsed.hostname.toLowerCase().replace(/^www\\./, "");
+    const path = parsed.pathname.replace(/\\/+$/, "") || "/";
+    return host + path.toLowerCase();
+  }catch(error){
+    return String(rawUrl).trim().toLowerCase().replace(/^https?:\\/\\//, "").replace(/^www\\./, "").split(/[?#]/)[0].replace(/\\/+$/, "");
+  }
+}
+
+function normalizeWebsiteName(name){
+  return String(name || "").normalize("NFKC").toLowerCase().replace(/[^\\p{L}\\p{N}]/gu, "");
+}
+
+function getUniqueServices(list){
+  const seenNames = new Set();
+  const seenUrls = new Set();
+  return list.filter(service => {
+    const nameKey = normalizeWebsiteName(service.name);
+    const urlKey = canonicalWebsiteKey(service.url);
+    if(seenNames.has(nameKey) || seenUrls.has(urlKey)) return false;
+    seenNames.add(nameKey);
+    seenUrls.add(urlKey);
+    return true;
+  });
+}
+
+function getService(name){
+  return services.find(service => service.name === name);
+}
+
+function makeCard(service){
+  const isFavorite = readStorage("amanFavorites").includes(service.name);
+  const safeName = JSON.stringify(service.name);
+
+  return `
+    <div class="service-card">
+      ${service.logo ? `<img class="bank-logo" src="${service.logo}" alt="${service.name} Logo" onerror="this.style.display='none'">` : ""}
+      <button class="favorite-btn ${isFavorite ? "saved" : ""}" onclick='toggleFavorite(${safeName})' aria-label="Favorite">
+        ${isFavorite ? "★" : "☆"}
+      </button>
+      <h3>${service.name}</h3>
+      <p>${service.description}</p>
+      <span class="tag">${service.category}</span>
+      <a class="visit-link" href="${service.url}" target="_blank" rel="noopener noreferrer" onclick='recordVisit(${safeName})'>वेबसाइट खोलें ↗</a>
+    </div>`;
+}
+
+function showCards(elementId,list,message){
+  const element=document.getElementById(elementId);
+  if(!list.length){
+    element.innerHTML=`<div class="empty">${message}</div>`;
+    return;
+  }
+  element.innerHTML=list.map(makeCard).join("");
+}
+
+function renderExtraSections(){
+  // Favorites और Recently Viewed अब अलग-अलग कार्ड सेक्शन में नहीं दिखते।
+  // इन्हें मुख्य सूची के filter से देखा जा सकता है।
+}
+
+function renderServices(){
+  const query=document.getElementById("searchInput").value.toLowerCase().trim();
+  const filter=document.getElementById("categoryFilter").value;
+  const activeCategory=selectedCategory !== "All" ? selectedCategory : filter;
+  const status=document.getElementById("statusFilter").value;
+  const favorites=readStorage("amanFavorites");
+  const history=readStorage("amanHistory");
+
+  // एक ही URL वाली वेबसाइट को केवल एक बार रखें।
+  const uniqueServices=getUniqueServices(services);
+
+  let sourceList=uniqueServices;
+  if(status==="Favorites") sourceList=uniqueServices.filter(service=>favorites.includes(service.name));
+  if(status==="History") sourceList=getUniqueServices(history.map(getService).filter(Boolean));
+
+  const filtered=sourceList.filter(service=>{
+    const matchesCategory=activeCategory === "All" || service.category === activeCategory;
+    const searchable=(service.name+" "+service.category+" "+service.description+" "+service.keywords).toLowerCase();
+    return matchesCategory && searchable.includes(query);
+  });
+
+  showCards("results",filtered,
+    status==="Favorites" ? "अभी कोई Favorite वेबसाइट नहीं है।" :
+    status==="History" ? "आपने अभी तक कोई वेबसाइट नहीं खोली है।" :
+    "कोई सेवा नहीं मिली। दूसरा शब्द खोजकर देखें।");
+}
+
+function toggleFavorite(name){
+  let favorites=readStorage("amanFavorites");
+  favorites=favorites.includes(name) ? favorites.filter(item=>item!==name) : [name,...favorites];
+  saveStorage("amanFavorites",favorites);
+  renderExtraSections();
+  renderServices();
+}
+
+function recordVisit(name){
+  let history=readStorage("amanHistory");
+  history=[name,...history.filter(item=>item!==name)].slice(0,15);
+  saveStorage("amanHistory",history);
+  renderExtraSections();
+}
+
+function clearFavorites(){
+  if(confirm("क्या आप अपने सभी Favorite Links हटाना चाहते हैं?")){
+    saveStorage("amanFavorites",[]);
+    renderExtraSections();
+    renderServices();
+  }
+}
+
+function clearHistory(){
+  if(confirm("क्या आप अपनी पूरी History साफ करना चाहते हैं?")){
+    saveStorage("amanHistory",[]);
+    renderExtraSections();
+  }
+}
+
+function searchServices(){
+  selectedCategory = "All";
+  document.querySelectorAll(".category").forEach(btn => btn.classList.remove("active"));
+  document.querySelector('[data-category="All"]').classList.add("active");
+  document.getElementById("categoryFilter").value = "All";
+  renderServices();
+}
+
+function resetFilters(){
+  selectedCategory = "All";
+  document.getElementById("searchInput").value = "";
+  document.getElementById("categoryFilter").value = "All";
+  document.getElementById("statusFilter").value = "All";
+  document.querySelectorAll(".category").forEach(btn => btn.classList.remove("active"));
+  document.querySelector('[data-category="All"]').classList.add("active");
+  renderServices();
+}
+
+document.querySelectorAll("#categoryGrid .category").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedCategory = button.dataset.category;
+    document.getElementById("categoryFilter").value = selectedCategory;
+    document.querySelectorAll("#categoryGrid .category").forEach(btn => btn.classList.remove("active"));
+    button.classList.add("active");
+    renderServices();
+  });
+});
+
+document.getElementById("categoryFilter").addEventListener("change", event => {
+  selectedCategory = event.target.value;
+  document.querySelectorAll("#categoryGrid .category").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.category === selectedCategory);
+  });
+  renderServices();
+});
+
+document.getElementById("searchInput").addEventListener("input", renderServices);
+document.getElementById("statusFilter").addEventListener("change", renderServices);
+
+async function resizeFormImage(type){
+  const file=document.getElementById(type+"File").files[0];
+  const width=Number(document.getElementById(type+"Width").value);
+  const height=Number(document.getElementById(type+"Height").value);
+  const maxKB=Number(document.getElementById(type+"KB").value);
+
+  const status=document.getElementById(type+"Status");
+  const download=document.getElementById(type+"Download");
+  download.style.display="none";
+
+  if(!file){
+    status.textContent="पहले Image चुनें।";
+    return;
+  }
+
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
+    status.textContent="कृपया JPG, PNG या WebP Image चुनें।";
+    return;
+  }
+
+  if(!Number.isInteger(width)||!Number.isInteger(height)||
+     width<1||height<1||width>5000||height>5000||
+     !Number.isFinite(maxKB)||maxKB<=0){
+    status.textContent="सही Pixel और KB की वैल्यू डालें।";
+    return;
+  }
+
+  if(file.size>20*1024*1024){
+    status.textContent="कृपया 20 MB से छोटी Image चुनें।";
+    return;
+  }
+
+  status.textContent="Image तैयार हो रही है...";
+  let imageURL;
+
+  try{
+    imageURL=URL.createObjectURL(file);
+    const image=new Image();
+
+    await new Promise((resolve,reject)=>{
+      image.onload=resolve;
+      image.onerror=()=>reject(new Error("Image load failed"));
+      image.src=imageURL;
+    });
+
+    const canvas=document.createElement("canvas");
+    canvas.width=width;
+    canvas.height=height;
+
+    const ctx=canvas.getContext("2d");
+    if(!ctx)throw new Error("Canvas unavailable");
+
+    // Image ko distort kiye bina box ke andar fit karta hai.
+    const scale=Math.min(width/image.width,height/image.height);
+    const drawWidth=image.width*scale;
+    const drawHeight=image.height*scale;
+
+    ctx.fillStyle="#ffffff";
+    ctx.fillRect(0,0,width,height);
+    ctx.drawImage(
+      image,
+      (width-drawWidth)/2,
+      (height-drawHeight)/2,
+      drawWidth,
+      drawHeight
+    );
+
+    const targetBytes=maxKB*1024;
+    let outputBlob=null;
+
+    for(let quality=0.92;quality>=0.18;quality-=0.06){
+      outputBlob=await new Promise(resolve=>{
+        canvas.toBlob(resolve,"image/jpeg",quality);
+      });
+
+      if(!outputBlob)throw new Error("Conversion failed");
+      if(outputBlob.size<=targetBytes)break;
+    }
+
+    if(!outputBlob||outputBlob.size>targetBytes){
+      status.textContent="इस Pixel में चुनी गई KB सीमा पूरी नहीं हुई। कम Pixel या अधिक KB सीमा आजमाएँ।";
+      return;
+    }
+
+    if(download.dataset.objectUrl){
+      URL.revokeObjectURL(download.dataset.objectUrl);
+    }
+
+    const outputURL=URL.createObjectURL(outputBlob);
+    download.href=outputURL;
+    download.dataset.objectUrl=outputURL;
+    download.download=type==="photo"?"resized-photo.jpg":"resized-signature.jpg";
+    download.style.display="block";
+
+    status.textContent=`सफल! ${width} × ${height} Pixel | ${(outputBlob.size/1024).toFixed(2)} KB`;
+
+  }catch(error){
+    status.textContent="Image तैयार नहीं हो सकी। दूसरी Image आजमाएँ।";
+  }finally{
+    if(imageURL)URL.revokeObjectURL(imageURL);
+  }
+}
+
+renderServices();
+renderExtraSections();
+</script>
+
+</body>
+</html>
